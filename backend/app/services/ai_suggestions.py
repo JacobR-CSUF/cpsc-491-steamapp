@@ -13,7 +13,7 @@ from app.core.config import get_settings
 from app.services.advanced_stats import missing_achievements
 from app.services.game_detail_service import get_owned_game
 
-MODEL = "gemini-flash-latest"
+MODEL = "gemini-3.1-flash-lite"
 MAX_ACHIEVEMENTS = 10
 ONE_DAY = 24 * 60 * 60
 
